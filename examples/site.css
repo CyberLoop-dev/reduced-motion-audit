@@ -1,0 +1,6 @@
+/* Example: one motion rule needs review. */
+.card { transition: transform 180ms ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+}

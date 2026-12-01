@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reduced-motion-audit"
+version = "1.0.0"
+description = "Read-only heuristic audit for CSS reduced-motion coverage."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "CyberLoop-dev" }]
+dependencies = []
+
+[project.scripts]
+reduced-motion-audit = "reduced_motion_audit.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
